@@ -4,13 +4,13 @@ import "./App.css";
 function App() {
 
   const [formData, setFormData] = useState({
-    study_ho: "",
+    study_hours: "",
     attendance: "",
-    sleep_ho: "",
-    internet_t: "",
-    assignmer: "",
-    previous_: "",
-    exam_sco: ""
+    sleep_hours: "",
+    internet_usage: "",
+    assignments_completed: "",
+    previous_score: "",
+    exam_score: ""
   });
 
   const [result, setResult] = useState("");
@@ -59,7 +59,7 @@ function App() {
 
         <input
           type="number"
-          name="study_ho"
+          name="study_hours"
           placeholder="Study Hours"
           onChange={handleChange}
           required
@@ -75,7 +75,7 @@ function App() {
 
         <input
           type="number"
-          name="sleep_ho"
+          name="sleep_hours"
           placeholder="Sleep Hours"
           onChange={handleChange}
           required
@@ -83,7 +83,7 @@ function App() {
 
         <input
           type="number"
-          name="internet_t"
+          name="internet_usage"
           placeholder="Internet Time"
           onChange={handleChange}
           required
@@ -91,7 +91,7 @@ function App() {
 
         <input
           type="number"
-          name="assignmer"
+          name="assignments_completed"
           placeholder="Assignment Score"
           onChange={handleChange}
           required
@@ -99,7 +99,7 @@ function App() {
 
         <input
           type="number"
-          name="previous_"
+          name="previous_score"
           placeholder="Previous Score"
           onChange={handleChange}
           required
@@ -107,7 +107,7 @@ function App() {
 
         <input
           type="number"
-          name="exam_sco"
+          name="exam_score"
           placeholder="Exam Score"
           onChange={handleChange}
           required

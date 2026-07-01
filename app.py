@@ -26,13 +26,13 @@ def predict():
         data = request.json
 
         df = pd.DataFrame([{
-            "study_ho": float(data["study_ho"]),
+            "study_hours": float(data["study_hours"]),
             "attendance": float(data["attendance"]),
-            "sleep_ho": float(data["sleep_ho"]),
-            "internet_t": float(data["internet_t"]),
-            "assignmer": float(data["assignmer"]),
-            "previous_": float(data["previous_"]),
-            "exam_sco": float(data["exam_sco"])
+            "sleep_hours": float(data["sleep_hours"]),
+            "internet_usage": float(data["internet_usage"]),
+            "assignments_completed": float(data["assignments_completed"]),
+            "previous_score": float(data["previous_score"]),
+            "exam_score": float(data["exam_score"])
         }])
 
         prediction = model.predict(df)

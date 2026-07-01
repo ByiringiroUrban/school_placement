@@ -9,13 +9,13 @@ encoder = joblib.load("../model/encoder.pkl")
 
 # Example new student data
 new_data = pd.DataFrame([{
-    "study_ho": 8,
+    "study_hours": 8,
     "attendance": 90,
-    "sleep_ho": 7,
-    "internet_t": 8,
-    "assignmer": 9,
-    "previous_": 70,
-    "exam_sco": 85
+    "sleep_hours": 7,
+    "internet_usage": 8,
+    "assignments_completed": 9,
+    "previous_score": 70,
+    "exam_score": 85
 }])
 
 # Predict
